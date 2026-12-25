@@ -2,6 +2,8 @@
 
 Cooli is a full-stack web platform designed to seamlessly connect daily wage workers, contractors, and blue-collar professionals with local employers instantly. Utilizing advanced geolocation matching and real-time communication, it removes the friction and inefficiency from the unorganized labor sector, making hiring fast, transparent, and reliable.
 
+**Live dashboard:** [Open Cooli](https://cooli-frontends.vercel.app/dashboard)
+
 ---
 
 ## 🚀 Key Features
